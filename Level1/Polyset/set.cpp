@@ -28,7 +28,7 @@ void set::insert(int *arr,int size)
     for(int i = 0;i < size ; i++)
     {
         if(!_bag.has(arr[i]))
-            _bag.has(arr[i]);
+            _bag.insert(arr[i]);
     }
 
 }
