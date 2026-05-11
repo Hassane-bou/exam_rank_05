@@ -12,8 +12,9 @@ searchable_array_bag::searchable_array_bag(const searchable_array_bag& obj)
 
 searchable_array_bag &searchable_array_bag::operator=(const searchable_array_bag& obj)
 {
-    if(this != &obj)
-        array_bag::operator=(obj);
+    if(this == &obj)
+        return(*this);
+    array_bag::operator=(obj);
     return *this;
 }
 

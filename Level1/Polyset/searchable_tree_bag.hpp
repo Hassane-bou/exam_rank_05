@@ -6,9 +6,6 @@
 
 class searchable_tree_bag: public searchable_bag, public tree_bag 
 {
-    private:
-         bool search_node(node* n,const int value)const ;
-
     public:
         searchable_tree_bag();
         ~searchable_tree_bag();

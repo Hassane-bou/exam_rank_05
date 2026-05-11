@@ -9,7 +9,7 @@ class set{
         set();
 
     public:
-        set(searchable_bag &_bag);
+        set(searchable_bag &bag);
         ~set();
         set(const set &obj);
         set& operator=(const set& obj);

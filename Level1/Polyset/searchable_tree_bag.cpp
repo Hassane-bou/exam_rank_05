@@ -11,8 +11,9 @@ tree_bag(obj) { }
 
 searchable_tree_bag& searchable_tree_bag::operator=(const searchable_tree_bag& obj)
 {
-    if(this != &obj)
-        tree_bag::operator=(obj);
+    if(this == &obj)
+        return *this;
+    tree_bag::operator=(obj);
     return *this;   
 }
 
