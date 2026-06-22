@@ -60,7 +60,7 @@ vect2& vect2::operator+=(const vect2& v)
     _x += v._x;
     _y +=v._y;
 
-    return (*this);
+    return (*this); 
 }
 
 vect2& vect2::operator-=(const vect2& v)

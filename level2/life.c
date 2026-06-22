@@ -10,7 +10,7 @@ int main (int argc, char **argv) {
     int height = atoi(argv[2]);
     int iterations = atoi(argv[3]);
     if (width <= 0 || height <= 0 || iterations < 0) return (1);
-    int grid[2][height +2][width +2];
+    int grid[2][height + 2][width +2];
 
     for(int i = 0; i < 2 ; i ++) {
         for(int h = 0; h < height + 2; h++) {
@@ -56,5 +56,4 @@ int main (int argc, char **argv) {
     return (0);
 }
 
-life_vbest.c
-2 Ko
+

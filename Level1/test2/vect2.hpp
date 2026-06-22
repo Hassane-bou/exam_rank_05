@@ -14,6 +14,10 @@ class vect2{
         vect2& operator=(const vect2& v);
         ~vect2();
 
+        
+        int& operator[] (int index);
+        int operator[] (int index) const;
+
         vect2& operator++() ;
         vect2 operator++(int) ;
         vect2& operator--();
@@ -35,8 +39,6 @@ class vect2{
         vect2 operator-() const;
 
 
-        int& operator[] (int index);
-        int operator[] (int index) const;
 
         bool operator!=(const vect2& obj) const;
 

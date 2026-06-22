@@ -1,22 +1,24 @@
 #include "set.hpp"
 
-set::set(searchable_bag &bag):_bag(bag) {}
+set::set(const searchable_bag &bag): _bag(bag) {}
 
-set::~set() {}
 
-set::set(const set& obj):_bag(obj._bag) {}
+set::~set() { }
+
+set::set(const set& obj):_bag(obj._bag){ }
+
 
 set& set::operator=(const set& obj)
 {
-    if(this == &obj)
-        return (*this);
-    _bag = obj._bag;
-    return(*this);
+    if(this != &obj)
+        _bag = obj._bag;
+    return *this;
 }
+
 
 bool set::has(int value) const
 {
-    return (_bag.has(value));
+    return(_bag.has(value));
 }
 
 void set::insert(int value)
@@ -25,6 +27,14 @@ void set::insert(int value)
         _bag.insert(value);
 }
 
+void set::insert(int arr*,int size)
+{
+    for(int i = 0;i < size;i++)
+    {
+        if(_bag.has(arr[i]))
+            _bag.insert(arr[i]);
+    }
+}
 
 void set::print() const
 {
@@ -34,17 +44,4 @@ void set::print() const
 void set::clear()
 {
     _bag.clear();
-}
-void set::insert(int *arr,int size)
-{
-    for(int i = 0; i < size; i++)
-    {
-        if(!_bag.has(arr[i]))
-            _bag.insert(arr[i]);
-    }
-}
-
-const searchable_bag& set::get_bag() const
-{
-    return(_bag);
 }
